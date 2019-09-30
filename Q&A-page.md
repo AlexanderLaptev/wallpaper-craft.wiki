@@ -2,6 +2,9 @@
 Q: How can I change the shade of the color?  
 A: The only way to do it now is to press the specified key (Left Shift by default, but it is configurable) and scroll the mouse wheel.
 
+Q: How can I access other wood types of Forestry blocks?   
+A: Just scroll it! Forestry blocks fully support scrolling!
+
 Q: Is there a way to remove a pattern from solid blocks?  
 A: Yes! Place blank press in the middle of crafting grid and surrounding it with blocks, from which you want to remove the pattern. Note: all blocks must have the same pattern!
 
