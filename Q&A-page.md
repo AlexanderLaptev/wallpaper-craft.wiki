@@ -8,5 +8,5 @@ A: Yes! Place blank press in the middle of crafting grid and surrounding it with
 Q: Is the new version compatible with the old port?  
 A: Unfortunately, no. If you have 1.12.2 worlds with blocks from previous version, they will be removed once you enter these world again.
 # Compatibility questions
-Q: Does the mod support Chisel?
+Q: Does the mod support Chisel?   
 A: Yes! You can change shade of the color of any block using chisel. Carving blocks to other variants is not supported now.
