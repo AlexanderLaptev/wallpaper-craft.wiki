@@ -13,3 +13,6 @@ A: Unfortunately, no. If you have 1.12.2 worlds with blocks from previous versio
 # Compatibility questions
 Q: Does the mod support Chisel?   
 A: Yes! You can change shade of the color of any block using chisel. Carving blocks to other variants is not supported now.
+
+Q: Do I need Forestry to craft new blocks?   
+A: No! They are crafted only with vanilla items.
