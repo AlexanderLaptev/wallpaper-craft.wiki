@@ -19,7 +19,8 @@ Forge version: 14.23.5.2768
 Mod version: 0.9-preAlpha   
 
 ### Bug issue requirements:
-1) Steps to reproduce
+1) Steps to reproduce   
+If you have encountered a crash, please attach crash log file or add a link to Pastebin etc.
 
 ### Enhancement issue requirements:
 1) Detailed description of feature
