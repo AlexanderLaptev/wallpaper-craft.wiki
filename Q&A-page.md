@@ -8,6 +8,8 @@ _**Q**: Is there a way to disable tooltip hints?_
 _**Q**: Is this an official port?_  
 **A**: Yes, it is. 
 
+***
+
 # Crafting related questions
 _**Q**: How to craft new blocks?_  
 **A**: See their recipes in JEI.
@@ -21,6 +23,8 @@ _**Q**: Is there a way to recolor a block, i.e. make it yellow instead of green?
 _**Q**: Is there a way to remove pattern from block?_  
 **A**: Yes, place pattern removal press and block, from which you want to remove the color, in a crafting grid. You will get its base block (e.g. you will get a stone block from block of "Stone bricks" pattern )
 
+***
+
 # Compatibility questions
 _**Q**: Do I need Forestry installed in order to play with this mod?_  
 **A**: No! Though some blocks use Forestry wood variants, Forestry is not required to craft these blocks. You can obtain all the variants by scrolling or crafting.
@@ -31,9 +35,14 @@ _**Q**: Can I make Forestry wood planks work with the scrolling feature?_
 _**Q**: Mod \<XXX\> doesn't work with this mod!_  
 **A**: Though we have tested this mod for compatibility for other well-known decorative mods, some inconveniences may occur. Please report all known compatibility issues on the issue tracker.
 
-# Issue related questions
+***
+
+# Contribution related questions
 _**Q**: I have a suggestion, how do I report it?_  
-**A**: Open an issue here, on GitHub. See the "Creating issues" wiki page.
+**A**: Open an issue here, on GitHub. See the ["Creating issues"](https://github.com/AlexanderLaptev/wallpaper-craft/wiki/Creating-issues) wiki page.
 
 _**Q**: I have found a bug, and I want to report it on the issue tracker. What information should I include?_   
-**A**: Please see "Creating issues" wiki page.
+**A**: Please see ["Creating issues"](https://github.com/AlexanderLaptev/wallpaper-craft/wiki/Creating-issues) wiki page.  
+
+_**Q**: I can help with translation of this mod!_  
+**A**: OK, please open an issue on the issue tracker so the developers can contact you.
