@@ -15,4 +15,4 @@ As this is a complete rewrite of the 1.10.2 version, we have introduced some new
 
 ## Gallery
 ![(Forestry update)](https://i.imgur.com/vjzqwFK.png)
-![(Colored paste)](https://imgur.com/a/NyNYiaZ)
+![(Colored paste)](https://imgur.com/a/NyNYiaZ.png)
