@@ -14,5 +14,9 @@ As this is a complete rewrite of the 1.10.2 version, we have introduced some new
 ***
 
 ## Gallery
+Forestry update:
 ![(Forestry update)](https://i.imgur.com/vjzqwFK.png)
-![(Colored paste)](https://imgur.com/a/NyNYiaZ.png)
+Colored paste:
+![(Colored paste)](https://i.imgur.com/VfDI0WC.jpg)
+Some new recipes:  
+![(New recipes)](https://i.imgur.com/1qKB95T.png)
