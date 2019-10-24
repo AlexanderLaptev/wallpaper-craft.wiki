@@ -28,6 +28,12 @@ _**Q**: Do I need Forestry installed in order to play with this mod?_
 _**Q**: Can I make Forestry wood planks work with the scrolling feature?_  
 **A**: Yes, there is such a config option
 
+_**Q**: Mod \<XXX\> doesn't work with this mod!_  
+**A**: Though we have tested this mod for compatibility for other well-known decorative mods, some inconveniences may occur. Please report all known compatibility issues on the issue tracker.
+
 # Issue related questions
 _**Q**: I have a suggestion, how do I report it?_  
 **A**: Open an issue here, on GitHub. See the "Creating issues" wiki page.
+
+_**Q**: I have found a bug, and I want to report it on the issue tracker. What information should I include?_   
+**A**: Please see "Creating issues" wiki page.
