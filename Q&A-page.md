@@ -1,18 +1,33 @@
 # General questions
-Q: How can I change the shade of the color?  
-A: The only way to do it now is to press the specified key (Left Shift by default, but it is configurable) and scroll the mouse wheel.
+_**Q**: How to change the variant of a block?_  
+**A**: There are two ways to to this. Press specified key ("LSHIFT" by default, configurable in controls) and scroll the mouse wheel. Alternatively you can place the block in a crafting grid. Output will be this block but with the next possible variant.
 
-Q: How can I access other wood types of Forestry blocks?   
-A: Just scroll it! Forestry blocks fully support scrolling!
+_**Q**: Is there a way to disable tooltip hints?_  
+**A**: There is, you can find such option in config file or GUI.
 
-Q: Is there a way to remove a pattern from solid blocks?  
-A: Yes! Place blank press in the middle of crafting grid and surrounding it with blocks, from which you want to remove the pattern. Note: all blocks must have the same pattern!
+_**Q**: Is this an official port?_  
+**A**: Yes, it is. 
 
-Q: Is the new version compatible with the old port?  
-A: Unfortunately, no. If you have 1.12.2 worlds with blocks from previous version, they will be removed once you enter these world again.
+# Crafting related questions
+_**Q**: How to craft new blocks?_  
+**A**: See their recipes in JEI.
+
+_**Q**: How to craft colored paste?_  
+**A**: Place vanilla dye of one of the corresponding colors (red, yellow, green, blue, cyan, purple, gray, brown) in a crafting grid together with a clay ball.
+
+_**Q**: Is there a way to recolor a block, i.e. make it yellow instead of green?_  
+**A**: Yes, place this block together with a piece of colored paste in a crafting grid.
+
+_**Q**: Is there a way to remove pattern from block?_  
+**A**: Yes, place pattern removal press and block, from which you want to remove the color, in a crafting grid. You will get its base block (e.g. you will get a stone block from block of "Stone bricks" pattern )
+
 # Compatibility questions
-Q: Does the mod support Chisel?   
-A: Yes! You can change shade of the color of any block using chisel. Carving blocks to other variants is not supported now.
+_**Q**: Do I need Forestry installed in order to play with this mod?_  
+**A**: No! Though some blocks use Forestry wood variants, Forestry is not required to craft these blocks. You can obtain all the variants by scrolling or crafting.
 
-Q: Do I need Forestry to craft new blocks?   
-A: No! They are crafted only with vanilla items.
+_**Q**: Can I make Forestry wood planks work with the scrolling feature?_  
+**A**: Yes, there is such a config option
+
+# Issue related questions
+_**Q**: I have a suggestion, how do I report it?_  
+**A**: Open an issue here, on GitHub. See the "Creating issues" wiki page.
