@@ -11,3 +11,8 @@ As this is a complete rewrite of the 1.10.2 version, we have introduced some new
 * Brand new crafting recipes: all recipes for blocks, presses and anything else have been changed
 * Codebase was completely rewritten to support quicker development
 * Scrolling key is now configurable in "Controls" menu
+***
+
+## Gallery
+![(Forestry update)](https://i.imgur.com/vjzqwFK.png)
+![(Colored paste)](https://imgur.com/a/NyNYiaZ)
