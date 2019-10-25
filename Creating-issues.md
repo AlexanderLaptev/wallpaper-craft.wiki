@@ -4,14 +4,14 @@ _If you want to report a bug, make a suggestion, contribute to the mod, create a
 
 
 ### Issue title requirements:
-1) Type of issue (bug, suggestion/enhancement, contribution related etc.) in brackets (e.g. [Bug] of [Enhancement])
-2) Subject of issue (e.g. New pattern)   
+1. Type of issue (bug, suggestion/enhancement, contribution related etc.) in brackets (e.g. [Bug] of [Enhancement])
+1. Subject of issue (e.g. New pattern)   
 For example: [Suggestion] New block pattern
 
 ### General issue requirements:
-1) Minecraft version
-2) Forge version
-3) Mod version
+1. Minecraft version
+2. Forge version
+3. Mod version
 
 For example:   
 MC version: 1.12.2   
