@@ -21,9 +21,12 @@ Mod version: 0.9-preAlpha
 ### Bug issue requirements:
 1) Steps to reproduce   
 If you have encountered a crash, please attach crash log file or add a link to Pastebin etc.
+2) What do you expect to happen
+3) What happens actually
+4) Server or client
 
 ### Enhancement issue requirements:
 1) Detailed description of feature
 
 _**Please create separate issues for each individual problem**._   
-Writing issues in a such format will help the developers much.
+Writing issues in a such format will help the developers deal with them faster.
