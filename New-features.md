@@ -6,11 +6,13 @@ As this is a complete rewrite of the 1.10.2 version, we have introduced some new
 * New config GUI with new options: you can now configure all mod aspects without leaving the game
 * Tooltip hints for new users
 * Vanilla wool will be registered to OreDictionary if corresponding config option is enabled and if it wasn't already registered.
+* Recolor recipe
 
 ### _**Major changes:**_
 * Brand new crafting recipes: all recipes for blocks, presses and anything else have been changed
 * Codebase was completely rewritten to support quicker development
 * Scrolling key is now configurable in "Controls" menu
+* Pattern removal recipe now requires a press
 ***
 
 ## Gallery
