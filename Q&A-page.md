@@ -5,9 +5,6 @@ _**Q**: How to change the variant of a block?_
 _**Q**: Is there a way to disable tooltip hints?_  
 **A**: There is, you can find such option in config file or GUI.
 
-_**Q**: Is this an official port?_  
-**A**: Yes, it is. 
-
 ***
 
 # Crafting related questions
