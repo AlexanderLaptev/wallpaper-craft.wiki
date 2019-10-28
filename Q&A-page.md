@@ -14,6 +14,9 @@ _**Q**: How to craft new blocks?_
 _**Q**: How to craft colored paste?_  
 **A**: Place vanilla dye of one of the corresponding colors (red, yellow, green, blue, cyan, purple, gray, brown) in a crafting grid together with a clay ball.
 
+_**Q**: I have too many pieces of colored paste. How do I combine them?_  
+**A**: Place two pieces of colored paste together in a crafting grid.
+
 _**Q**: Is there a way to recolor a block, i.e. make it yellow instead of green?_  
 **A**: Yes, place this block together with a piece of colored paste in a crafting grid.
 
