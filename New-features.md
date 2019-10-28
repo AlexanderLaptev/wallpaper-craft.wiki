@@ -21,5 +21,5 @@ Forestry update:
 ![(Forestry update)](https://i.imgur.com/vjzqwFK.png)
 Colored paste:
 ![(Colored paste)](https://i.imgur.com/kGEP1Ao.png)
-Some new recipes:  
-![(New recipes)](https://i.imgur.com/1qKB95T.png)
+Some new recipes (all recipes are shapeless):  
+![(New recipes)](https://i.imgur.com/PyrrzyQ.png)
