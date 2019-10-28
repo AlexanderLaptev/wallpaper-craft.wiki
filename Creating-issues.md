@@ -20,7 +20,7 @@ Mod version: 0.9-preAlpha
 
 ### Bug issue requirements:
 1) Steps to reproduce   
-If you have encountered a crash, please attach crash log file or add a link to Pastebin etc.
+2) If you have encountered a crash, please attach crash log file or add a link to Pastebin etc.
 2) What do you expect to happen
 3) What happens actually
 4) Server or client
