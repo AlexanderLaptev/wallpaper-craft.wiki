@@ -1,0 +1,5 @@
+1. [Home](Home)
+1. [New features](New-features)
+1. [Q&A](Q&A-page)
+1. [Recipes](Recipes)
+1. [Creating issues](Creating-issues)
