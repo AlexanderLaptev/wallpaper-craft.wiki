@@ -6,7 +6,8 @@ As this is a complete rewrite of the 1.10.2 version, we have introduced some new
 * New config GUI with new options: you can now configure all mod aspects without leaving the game
 * Tooltip hints for new users
 * Vanilla wool will be registered to OreDictionary if corresponding config option is enabled and if it wasn't already registered.
-* Recolor recipe
+* Recolor recipe. You can now recolor blocks by placing them together with a piece of colored paste in a crafting grid.
+* Version checker. Now you will always know when new version comes out!
 
 ### _**Major changes:**_
 * Brand new crafting recipes: all recipes for blocks, presses and anything else have been changed
