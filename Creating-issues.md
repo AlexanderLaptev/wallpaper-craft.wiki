@@ -14,9 +14,9 @@ For example: [Suggestion] New block pattern
 3. Mod version
 
 For example:   
-MC version: 1.12.2   
-Forge version: 14.23.5.2768   
-Mod version: 0.9-preAlpha   
+MC version: 1.12.2
+Forge version: 14.23.5.2768  
+Mod version: 0.9-preAlpha
 
 ### Bug issue requirements:
 1) Steps to reproduce   
