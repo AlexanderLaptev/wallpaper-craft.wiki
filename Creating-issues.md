@@ -28,5 +28,7 @@ Mod version: 0.9-preAlpha
 ### Enhancement issue requirements:
 1) Detailed description of feature
 
+_Be ready to provide additional information._
+
 _**Please create separate issues for each individual problem**._   
 Writing issues in a such format will help the developers deal with them faster.
