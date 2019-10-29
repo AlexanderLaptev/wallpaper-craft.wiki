@@ -4,7 +4,7 @@ _If you want to report a bug, make a suggestion, contribute to the mod, create a
 
 
 ### Issue title requirements:
-1. Type of issue (bug, suggestion/enhancement, contribution related etc.) in brackets (e.g. `[Bug]` of `[Enhancement]`)
+1. Type of issue (bug, suggestion/enhancement, contribution related etc.) in brackets (e.g. `[Bug]` or `[Enhancement]`)
 1. Subject of issue (e.g. New pattern)   
 For example: `[Suggestion] New block pattern`
 
