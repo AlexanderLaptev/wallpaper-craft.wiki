@@ -1,6 +1,6 @@
 # General questions
 _**Q**: How to change the variant of a block?_  
-**A**: There are two ways to to this. Press specified key ("LSHIFT" by default, configurable in controls) and scroll the mouse wheel. Alternatively you can place the block in a crafting grid. Output will be this block but with the next possible variant.
+**A**: There are two ways to do this. Press the specified key ("LSHIFT" by default, configurable in controls) and scroll the mouse wheel. Alternatively, you can place the block in a crafting grid. Output will be this block but with the next possible variant.
 
 _**Q**: Is there a way to disable tooltip hints?_  
 **A**: There is, you can find such option in config file or GUI.
